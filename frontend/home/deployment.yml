@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: home
-        image: 496907136957.dkr.ecr.us-east-1.amazonaws.com/shopping-site-home:a72f2b1f39f3e3e2cde0babe541c103a861c302f
+        image: 742460038752.dkr.ecr.us-east-1.amazonaws.com/shopping-site-home:36831de1118336831bb21ca6dabd9ccb5a4586eb
         ports:
         - containerPort: 80
 ---
